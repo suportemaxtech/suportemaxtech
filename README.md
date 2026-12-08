@@ -7,16 +7,14 @@ Atuo em Tecnologia da Informação desde 2002, construindo minha trajetória pri
 Minha experiência reúne suporte técnico, infraestrutura, redes, sistemas, automação comercial e integração entre tecnologia e operações.
 
 Atualmente curso **Análise e Desenvolvimento de Sistemas (ADS)**, ampliando meus conhecimentos em desenvolvimento, arquitetura de sistemas e soluções tecnológicas.
----
 
-**Max Xavier Coutinho**  
-*Tecnologia, experiência prática e aprendizado contínuo.*
+---
 
 ## 📫 Contato profissional
 
-- 💼 LinkedIn: [Max Xavier](https://www.linkedin.com/in/max-xavier-coutinho/)
+- 💼 LinkedIn: [Max Xavier Coutinho](https://www.linkedin.com/in/max-xavier-coutinho/)
 - 💻 GitHub: [@suportemaxtech](https://github.com/suportemaxtech)
-  
+
 ---
 
 ## 👨‍💻 Sobre mim
@@ -41,18 +39,23 @@ Também utilizo Inteligência Artificial como ferramenta de apoio à pesquisa t�
 ## 💻 Tecnologias e ferramentas
 
 ### Redes e infraestrutura
+
 `MikroTik` · `RouterOS` · `TCP/IP` · `DNS` · `DHCP` · `Firewall`
 
 ### Sistemas e servidores
+
 `Linux` · `Windows Server` · `Proxmox` · `Docker`
 
 ### Cloud e serviços
+
 `Microsoft 365` · `Microsoft Entra ID` · `Cloudflare` · `AWS`
 
 ### Sistemas e aplicações
+
 `ERP` · `Odoo` · `Bling` · `WordPress` · `TEF`
 
 ### Desenvolvimento e produtividade
+
 `GitHub` · `Terraform` · `Inteligência Artificial`
 
 *Essas tecnologias representam experiências práticas, estudos e ferramentas em desenvolvimento contínuo, não necessariamente especialização em todas elas.*
@@ -85,5 +88,3 @@ Acredito que a tecnologia exige atualização constante. Por isso, mantenho uma 
 Continuar evoluindo na área de Tecnologia da Informação, unindo experiência prática, capacidade de diagnóstico, visão sistêmica e desenvolvimento de soluções.
 
 Meu objetivo é transformar problemas reais em soluções tecnológicas que funcionem na prática.
-
-
